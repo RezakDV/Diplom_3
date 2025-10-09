@@ -1,0 +1,9 @@
+BASE_URL = "https://stellarburgers.nomoreparties.site"
+MAIN_URL = BASE_URL
+LOGIN_URL = f"{BASE_URL}/login"
+FORGOT_PASSWORD_URL = f"{BASE_URL}/forgot-password"
+RESET_PASSWORD_URL = f"{BASE_URL}/reset-password"
+LOGIN_API_URL = f"{BASE_URL}/api/auth/login"
+PROFILE_URL = f"{BASE_URL}/account/profile"
+ORDER_HISTORY_URL = f"{BASE_URL}/account/order-history"
+ORDER_FEED_URL = f"{BASE_URL}/feed"
